@@ -1,0 +1,8 @@
+{
+  "name": "Remix Copy of Scholastic Web Creator",
+  "description": "Expert AI generator for complete, responsive school websites including all pages, clean code, and modern academic features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
